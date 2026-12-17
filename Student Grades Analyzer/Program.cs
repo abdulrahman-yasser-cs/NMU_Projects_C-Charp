@@ -64,58 +64,59 @@ namespace App
             while (choice != 0);
         }
 
-            static void DisplayAllGrades(double[] grades1)
+        static void DisplayAllGrades(double[] grades1)
+        {
+            for (int k = 0; k < grades1.Length; k++)
             {
-                for (int k=0; k<grades1.Length; k++)
-                {
-                    Console.WriteLine($"Grade {k + 1}: {grades1[k]}");
-                }
-
-            }
-             
-            static double CalculateAverageGrade(double[] grades2)
-            {
-                double sum = 0; 
-                for(int x=0; x<grades2.Length; x++)
-                {
-                    sum += grades2[x];
-                }
-                  
-                return sum / grades2.Length;
+                Console.WriteLine($"Grade {k + 1}: {grades1[k]}");
             }
 
-            static void DisplayHighestGrade(double[] grades3)
-            {
-              double highest = grades3[0];
-              foreach(double gradeHighest in grades3)
-              {
-                    if(gradeHighest > highest)
-                    {
-                        highest = gradeHighest;
-                    }
-              }
-               Console.WriteLine($"{highest}");
-            } 
+        }
 
-            static void DisplayPassFailStatistics(double[] grades4)
+        static double CalculateAverageGrade(double[] grades2)
+        {
+            double sum = 0;
+            for (int x = 0; x < grades2.Length; x++)
             {
-                int passCount = 0;
-                int failCount = 0;
-
-                for (int i = 0; i < grades4.Length; i++)
-                {
-                    if (grades4[i] >= 50)
-                    {
-                        passCount++;
-                    }
-                    else
-                    {
-                        failCount++;
-                    }
-                }
-                Console.WriteLine($"Pass Count: {passCount}\nFail Count: {failCount}\n");
+                sum += grades2[x];
             }
 
-        
+            return sum / grades2.Length;
+        }
+
+        static void DisplayHighestGrade(double[] grades3)
+        {
+            double highest = grades3[0];
+            foreach (double gradeHighest in grades3)
+            {
+                if (gradeHighest > highest)
+                {
+                    highest = gradeHighest;
+                }
+            }
+            Console.WriteLine($"{highest}");
+        }
+
+        static void DisplayPassFailStatistics(double[] grades4)
+        {
+            int passCount = 0;
+            int failCount = 0;
+
+            for (int i = 0; i < grades4.Length; i++)
+            {
+                if (grades4[i] >= 50)
+                {
+                    passCount++;
+                }
+                else
+                {
+                    failCount++;
+                }
+            }
+            Console.WriteLine($"Pass Count: {passCount}\nFail Count: {failCount}\n");
+        }
+
+
     }
 }
+
