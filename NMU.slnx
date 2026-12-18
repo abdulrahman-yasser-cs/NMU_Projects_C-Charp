@@ -1,5 +1,4 @@
 <Solution>
-  <Project Path="CSE014/CSE014.csproj" />
   <Project Path="Shopping Bill Calculator/Shopping Bill Calculator.csproj" Id="60c66c1b-3ce3-4699-a489-92d4f85449d3" />
   <Project Path="Student Grades Analyzer/Student Grades Analyzer.csproj" Id="a9a08963-2422-4b59-9f25-53dcd3aea79f" />
 </Solution>
